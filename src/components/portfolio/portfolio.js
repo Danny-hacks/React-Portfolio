@@ -122,7 +122,6 @@ const cmsProjects = [
     description:
       "Mauriexcursion – A WordPress site built with Elementor, crafted to showcase Mauritius tours and provide a smooth booking experience.",
     technologies: ["WordPress", "Elementor"],
-    demo: "https://mauriexcursion.com/",
   },
   {
     id: 12,
@@ -285,7 +284,7 @@ const Portfolio = () => {
   const renderProjectCard = (project, isPersonal = true) => (
     <div className='portfolio_item' key={project.id}>
       <div className='portfolio_item-image'>
-        {isPersonal ? (
+        {isPersonal || !project.demo ? (
           <img src={project.image} alt={project.title} loading='lazy' />
         ) : (
           <a href={project.demo} target='_blank' rel='noreferrer'>
