@@ -11,7 +11,7 @@ Daniel Obiefule is a Software Engineer currently focused on web development who 
 - About: background, specialization, and soft skills
 - Experience: technology stack across CMS & tools (WordPress, Elementor, Thrive Architect, WooCommerce, GoHighLevel, Zapier, Git), frontend (HTML5, CSS3, JavaScript, React, Bootstrap), backend (Node.js, PHP, Java, Python, MySQL, MongoDB, REST APIs), and IT support/networking
 - Services: front-end development & web design, WordPress & funnels, site maintenance & optimization
-- Portfolio: live client projects (WordPress/Elementor sites and GoHighLevel funnels) and personal projects (Figma designs, JavaScript apps)
+- Portfolio: live client projects (WordPress/Elementor sites and GoHighLevel funnels) and personal projects (AFTR, a full-stack event ticketing platform at https://aftr.events, plus Figma designs and JavaScript apps)
 - Contact: email and WhatsApp
 
 ## Links

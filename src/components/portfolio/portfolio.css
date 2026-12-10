@@ -49,6 +49,14 @@
   margin-top: 2rem;
 }
 
+/* Sub-category Note */
+.portfolio_category-note {
+  text-align: center;
+  color: var(--color-light);
+  margin-top: -1.5rem;
+  margin-bottom: 2rem;
+}
+
 /* Grid Layout */
 .portfolio_container {
   display: grid;

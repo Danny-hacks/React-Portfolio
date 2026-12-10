@@ -6,13 +6,9 @@ import IMG1 from "../../assets/TaskManagementFIgma.png";
 import IMG2 from "../../assets/WeRecycleFigma.png";
 import IMG3 from "../../assets/portfolio1.png";
 import IMG4 from "../../assets/portfolio2.png";
-import IMG7 from "../../assets/HMT-Home.png";
 import IMG8 from "../../assets/SaffCoaching-preview.png";
-import IMG9 from "../../assets/RobustRoast-preview.png";
-import IMG10 from "../../assets/MyWheelOfLuck-preview.png";
 import IMG11 from "../../assets/LMC-preview.png";
 import IMG12 from "../../assets/Mauriexcursion-preview.png";
-import IMG13 from "../../assets/TheSoccerFramework-preview.png";
 import IMG14 from "../../assets/JamieLandreman-preview.png";
 import IMG15 from "../../assets/FillinMauritius-preview.jpg";
 import IMG16 from "../../assets/ArtemisCascavelle-preview.jpg";
@@ -21,6 +17,10 @@ import IMG18 from "../../assets/PrimePillar-preview.jpg";
 import IMG19 from "../../assets/TheFaceClinic-preview.jpg";
 import IMG20 from "../../assets/BeyondProperty-preview.jpg";
 import IMG21 from "../../assets/Guipin-preview.jpg";
+import IMG22 from "../../assets/EdisonIntegrated-preview.jpg";
+import IMG23 from "../../assets/IOIFoundation-preview.jpg";
+import IMG24 from "../../assets/LifetimeResettlement-preview.jpg";
+import IMG25 from "../../assets/AFTR-preview.jpg";
 
 // =====================
 // Projects Data
@@ -46,6 +46,33 @@ const cmsProjects = [
   },
   {
     id: 3,
+    image: IMG22,
+    title: "Edison Integrated",
+    description:
+      "Corporate site for Edison Integrated, a Mauritius heat pump, solar, and water solutions company founded in 1993. Covers its product ranges, services, and completed projects, with quote requests.",
+    technologies: ["WordPress", "Elementor"],
+    demo: "https://www.edisonintegratedltd.com/",
+  },
+  {
+    id: 4,
+    image: IMG23,
+    title: "Indian Ocean Islands Foundation",
+    description:
+      "Website for the Indian Ocean Islands Foundation (IOIF), a sustainability non-profit, presenting its mission, services, projects, and events.",
+    technologies: ["WordPress", "Elementor"],
+    demo: "https://ioi-foundation.org/",
+  },
+  {
+    id: 5,
+    image: IMG24,
+    title: "Lifetime Resettlement Services",
+    description:
+      "Bilingual site for a licensed Canada immigration and settlement consultancy, with service pages, an online assessment, and consultation booking.",
+    technologies: ["WordPress", "Elementor", "GoHighLevel", "English/French Translation"],
+    demo: "https://lifetimeresettlement.com/",
+  },
+  {
+    id: 6,
     image: IMG17,
     title: "Artemis Hospitals Mauritius",
     description:
@@ -54,7 +81,7 @@ const cmsProjects = [
     demo: "https://artemismauritius.mu/",
   },
   {
-    id: 4,
+    id: 7,
     image: IMG18,
     title: "Prime Pillar Group",
     description:
@@ -63,16 +90,7 @@ const cmsProjects = [
     demo: "https://primepillar.net/",
   },
   {
-    id: 5,
-    image: IMG19,
-    title: "The Face Clinic",
-    description:
-      "Website for The Face Clinic, a non-surgical aesthetic clinic, with treatment menus, online booking, and patient concierge info.",
-    technologies: ["WordPress", "Elementor", "English/French Translation"],
-    demo: "https://thefaceclinic.mu/",
-  },
-  {
-    id: 6,
+    id: 8,
     image: IMG20,
     title: "Beyond Property",
     description:
@@ -81,7 +99,7 @@ const cmsProjects = [
     demo: "https://beyondproperty.mu/",
   },
   {
-    id: 7,
+    id: 9,
     image: IMG21,
     title: "Guipin",
     description:
@@ -90,61 +108,7 @@ const cmsProjects = [
     demo: "https://guipin.mu/",
   },
   {
-    id: 8,
-    image: IMG7,
-    title: "Harel Mallac Technologies",
-    description:
-      "Harel Mallac Technologies official site, crafted with WordPress & Thrive Architect for a clean and professional online presence.",
-    technologies: ["WordPress", "Thrive Architect"],
-    demo: "https://harelmallactechnologies.com/",
-  },
-  {
-    id: 9,
-    image: IMG9,
-    title: "Robust Roast",
-    description:
-      "HeatMaster Grill Mat Funnel – A high-converting sales funnel built on GoHighLevel to showcase and sell the reusable grill mat online.",
-    technologies: ["GoHighLevel", "Funnels"],
-    demo: "https://robustroast.com/grill-mat",
-  },
-  {
     id: 10,
-    image: IMG10,
-    title: "My Wheel Of Luck",
-    description:
-      "MyWheelOfLuck.com – Website built on GoHighLevel featuring interactive spin wheels to capture leads and boost user engagement.",
-    technologies: ["GoHighLevel"],
-    demo: "https://mywheelofluck.com",
-  },
-  {
-    id: 11,
-    image: IMG13,
-    title: "The Soccer Framework",
-    description:
-      "High-converting GoHighLevel funnel for Riley Lynch's Soccer Framework, helping parents connect their kids with the expert-led soccer training program.",
-    technologies: ["GoHighLevel", "Funnels", "Email Campaign & Automation"],
-    demo: "https://soccerframework.com/elite",
-  },
-  {
-    id: 12,
-    image: IMG14,
-    title: "Jamie Landreman",
-    description:
-      "Jamie Landreman – Professional GoHighLevel funnel for Jamie Landreman, designed to showcase services and help business owners scale with proven systems.",
-    technologies: ["GoHighLevel", "Funnels", "Email Campaign & Automation"],
-    demo: "https://jamielandreman.com/",
-  },
-  {
-    id: 13,
-    image: IMG8,
-    title: "Saff Coaching Co",
-    description:
-      "Saff Coaching Co – Professional website designed for a leadership coach to highlight services and expertise.",
-    technologies: ["WordPress", "Thrive Architect"],
-    demo: "https://saffcoachingco.com/",
-  },
-  {
-    id: 14,
     image: IMG11,
     title: "Labourdonnais Management Ltd",
     description:
@@ -153,7 +117,7 @@ const cmsProjects = [
     demo: "https://www.lmcltd.mu/",
   },
   {
-    id: 15,
+    id: 11,
     image: IMG12,
     title: "Mauriexcursion",
     description:
@@ -161,11 +125,47 @@ const cmsProjects = [
     technologies: ["WordPress", "Elementor"],
     demo: "https://mauriexcursion.com/",
   },
+  {
+    id: 12,
+    image: IMG19,
+    title: "The Face Clinic",
+    description:
+      "Website for The Face Clinic, a non-surgical aesthetic clinic, with treatment menus, online booking, and patient concierge info.",
+    technologies: ["WordPress", "Elementor", "English/French Translation"],
+    demo: "https://thefaceclinic.mu/",
+  },
+  {
+    id: 13,
+    image: IMG14,
+    title: "Jamie Landreman",
+    description:
+      "Jamie Landreman – Professional GoHighLevel funnel for Jamie Landreman, designed to showcase services and help business owners scale with proven systems.",
+    technologies: ["GoHighLevel", "Funnels", "Email Campaign & Automation"],
+    demo: "https://jamielandreman.com/",
+  },
+  {
+    id: 14,
+    image: IMG8,
+    title: "Saff Coaching Co",
+    description:
+      "Saff Coaching Co – Professional website designed for a leadership coach to highlight services and expertise.",
+    technologies: ["WordPress", "Thrive Architect"],
+    demo: "https://saffcoachingco.com/",
+  },
 ];
 
 const personalProjects = [
   {
     id: 1,
+    image: IMG25,
+    title: "AFTR – After Dark Socials",
+    description:
+      "Full-stack event ticketing platform for a Mauritius nightlife brand. I took over development in September 2026, adding ticket tiers, dynamic table pricing, and admin tools, and improving QR check-in and SEO.",
+    technologies: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
+    demo: "https://aftr.events",
+  },
+  {
+    id: 2,
     image: IMG1,
     title: "Task Management Figma Design",
     description: "Mobile app UI design prototype in Figma.",
@@ -175,7 +175,7 @@ const personalProjects = [
     demo: "https://www.figma.com/proto/9fDYFK9y2OcAnigBzIFU7n/Task-Management-Mobile-App?node-id=5-1974&p=f",
   },
   {
-    id: 2,
+    id: 3,
     image: IMG2,
     title: "WeRecycle Figma Design",
     description: "UI design for a recycling app in Figma.",
@@ -185,7 +185,7 @@ const personalProjects = [
     demo: "https://acrobat.adobe.com/id/urn:aaid:sc:EU:205d2c71-63ef-488b-abad-1efae3c498d8",
   },
   {
-    id: 3,
+    id: 4,
     image: IMG3,
     title: "TodoList WebApp",
     description: "Simple todo list web app with JavaScript, HTML & CSS.",
@@ -194,7 +194,7 @@ const personalProjects = [
     demo: "https://webapp-todolist.netlify.app",
   },
   {
-    id: 4,
+    id: 5,
     image: IMG4,
     title: "Color Generator App",
     description: "React app for generating color palettes.",
@@ -349,6 +349,9 @@ const Portfolio = () => {
         {/* CMS Projects */}
         <div className='portfolio_category' ref={cmsSectionRef}>
           <h3 className='text-primary'>Live Projects</h3>
+          <p className='portfolio_category-note'>
+            Client work built at Beyond Digital
+          </p>
           <div className='portfolio_container'>
             {displayedCmsProjects.map((project) =>
               renderProjectCard(project, false)
