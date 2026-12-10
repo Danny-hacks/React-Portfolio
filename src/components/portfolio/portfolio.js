@@ -2,7 +2,6 @@ import React, { useState, useRef } from "react";
 import "./portfolio.css";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
-import IMG1 from "../../assets/TaskManagementFIgma.png";
 import IMG2 from "../../assets/WeRecycleFigma.png";
 import IMG3 from "../../assets/portfolio1.png";
 import IMG4 from "../../assets/portfolio2.png";
@@ -166,16 +165,6 @@ const personalProjects = [
   },
   {
     id: 2,
-    image: IMG1,
-    title: "Task Management Figma Design",
-    description: "Mobile app UI design prototype in Figma.",
-    technologies: ["Figma"],
-    github:
-      "https://www.figma.com/design/9fDYFK9y2OcAnigBzIFU7n/Task-Management-Mobile-App?node-id=0-1&t=IXug0AaG1CUWEj3I-1",
-    demo: "https://www.figma.com/proto/9fDYFK9y2OcAnigBzIFU7n/Task-Management-Mobile-App?node-id=5-1974&p=f",
-  },
-  {
-    id: 3,
     image: IMG2,
     title: "WeRecycle Figma Design",
     description: "UI design for a recycling app in Figma.",
@@ -185,7 +174,7 @@ const personalProjects = [
     demo: "https://acrobat.adobe.com/id/urn:aaid:sc:EU:205d2c71-63ef-488b-abad-1efae3c498d8",
   },
   {
-    id: 4,
+    id: 3,
     image: IMG3,
     title: "TodoList WebApp",
     description: "Simple todo list web app with JavaScript, HTML & CSS.",
@@ -194,7 +183,7 @@ const personalProjects = [
     demo: "https://webapp-todolist.netlify.app",
   },
   {
-    id: 5,
+    id: 4,
     image: IMG4,
     title: "Color Generator App",
     description: "React app for generating color palettes.",
